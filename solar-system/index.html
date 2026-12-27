@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>태양계의 여덟 행성</title>
+  <meta name="description" content="수성부터 해왕성까지, 태양계 여덟 행성의 크기와 특징을 지구와 비교해 보세요.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='%23f2b84b'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>태양계의 여덟 행성</h1>
+    <p>행성을 눌러 보세요. 태양에서 가까운 순서예요.</p>
+  </header>
+
+  <main>
+    <nav class="orbit" id="orbit" aria-label="행성 선택"></nav>
+
+    <section class="detail" id="detail" aria-live="polite">
+      <figure class="stage">
+        <div class="scale" id="scale"></div>
+        <figcaption id="caption"></figcaption>
+      </figure>
+
+      <div class="info">
+        <h2 id="name"></h2>
+        <p class="summary" id="summary"></p>
+        <dl id="facts"></dl>
+        <p class="fun" id="fun"></p>
+      </div>
+    </section>
+
+    <div class="pager">
+      <button type="button" id="prev"></button>
+      <button type="button" id="next"></button>
+    </div>
+
+    <noscript>이 페이지는 자바스크립트를 켜야 볼 수 있어요.</noscript>
+  </main>
+
+  <footer>
+    <p>기온은 평균값이에요. 목성, 토성, 천왕성, 해왕성은 단단한 땅이 없어서 대기에서 잰 값이에요. 행성 그림은 실제 사진이 아니에요.</p>
+    <p>출처: <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/">NASA Planetary Fact Sheet</a> (2026년 12월 27일 확인)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
